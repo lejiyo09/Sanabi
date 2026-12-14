@@ -1,0 +1,574 @@
+{
+"colliders": [
+{
+"type": "PolygonCollider2D",
+"name": "?",
+"layer": "Default",
+"trigger": true,
+"x": 0.0,
+"y": 0.0,
+"w": 0,
+"h": 0
+},
+{
+"type": "BoxCollider2D",
+"name": "MagoWelcome",
+"layer": "Ground",
+"trigger": false,
+"x": -101.716,
+"y": -13.802,
+"w": 17.522,
+"h": 10.577
+},
+{
+"type": "BoxCollider2D",
+"name": "SavePoint (1)",
+"layer": "Default",
+"trigger": true,
+"x": -6.713,
+"y": -20.058,
+"w": 5.361,
+"h": 7.551
+},
+{
+"type": "PolygonCollider2D",
+"name": "?",
+"layer": "Default",
+"trigger": true,
+"x": 0.0,
+"y": 0.0,
+"w": 0,
+"h": 0
+},
+{
+"type": "BoxCollider2D",
+"name": "Spr_C1_Prop_Board02",
+"layer": "Ground",
+"trigger": false,
+"x": -46.766,
+"y": 19.615,
+"w": 2.405,
+"h": 1.509
+},
+{
+"type": "PolygonCollider2D",
+"name": "Flow3",
+"layer": "Confiner",
+"trigger": true,
+"x": 84.809,
+"y": 27.548,
+"w": 0.0,
+"h": 0.0
+},
+{
+"type": "PolygonCollider2D",
+"name": "Flow2",
+"layer": "Confiner",
+"trigger": true,
+"x": -71.091,
+"y": 21.848,
+"w": 0.0,
+"h": 0.0
+},
+{
+"type": "BoxCollider2D",
+"name": "DeadZone",
+"layer": "DeadZone",
+"trigger": false,
+"x": -34.93,
+"y": -33.505,
+"w": 20.033,
+"h": 3.611
+},
+{
+"type": "BoxCollider2D",
+"name": "?",
+"layer": "Default",
+"trigger": false,
+"x": 6.03,
+"y": 2.995,
+"w": 3.871,
+"h": 16.178
+},
+{
+"type": "PolygonCollider2D",
+"name": "Flow1",
+"layer": "Confiner",
+"trigger": true,
+"x": -71.091,
+"y": 21.848,
+"w": 0.0,
+"h": 0.0
+}
+],
+"prefabs": [
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (14)",
+"x": 115.69,
+"y": 37.13
+},
+{
+"prefab": "Chapter.prefab",
+"name": "Chapter1",
+"x": 112.8,
+"y": 30.077
+},
+{
+"prefab": "TurretSpawner.prefab",
+"name": "TurretSpawner",
+"x": -24.762,
+"y": -6.343
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (1)",
+"x": 59.79,
+"y": 17.498
+},
+{
+"prefab": "Chapter.prefab",
+"name": "Chapter2",
+"x": 112.8,
+"y": 30.077
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (9)",
+"x": 82.31,
+"y": 18.875
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (11)",
+"x": -3.81,
+"y": -9.02
+},
+{
+"prefab": "BossRoomEntrance.prefab",
+"name": "BossRoomEntrance",
+"x": 162.969,
+"y": 47.089
+},
+{
+"prefab": "DamagedCollider.prefab",
+"name": "DamagedCollider (3)",
+"x": 48.11,
+"y": 24.36
+},
+{
+"prefab": "DamagedCollider.prefab",
+"name": "DamagedCollider (2)",
+"x": 23.7,
+"y": 13.119
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (2)",
+"x": 65.26,
+"y": 21.418
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (12)",
+"x": 34.11,
+"y": -6.973
+},
+{
+"prefab": "TrooperSpawner.prefab",
+"name": "TrooperSpawner (1)",
+"x": -15.642,
+"y": -21.853
+},
+{
+"prefab": "Platform_Holder.prefab",
+"name": "Platform_Holder",
+"x": -37.98,
+"y": -10.09
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider",
+"x": -15.942,
+"y": 2.383
+},
+{
+"prefab": "PlayerEventTrigger.prefab",
+"name": "ConfinerChanger_Chapter2ToChapter1",
+"x": 29.017,
+"y": 1.995
+},
+{
+"prefab": "TrooperSpawner.prefab",
+"name": "TrooperSpawner (2)",
+"x": 21.878,
+"y": -21.763
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (14)",
+"x": 85.022,
+"y": 27.701
+},
+{
+"prefab": "Player_SNB.prefab",
+"name": "Player_SNB",
+"x": 3.0,
+"y": 20.21
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (6)",
+"x": 101.31,
+"y": 36.725
+},
+{
+"prefab": "SavePoint.prefab",
+"name": "SavePoint (2)",
+"x": 2.59,
+"y": 30.4
+},
+{
+"prefab": "PlayerEventTrigger.prefab",
+"name": "PlayerEventTrigger (1)",
+"x": 148.438,
+"y": 46.334
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (12)",
+"x": 128.129,
+"y": 18.551
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (15)",
+"x": 87.82,
+"y": 18.57
+},
+{
+"prefab": "PlayerEventTrigger.prefab",
+"name": "ConfinerChanger_ChapterMainToChapter1",
+"x": -100.296,
+"y": -5.468
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (10)",
+"x": 87.9,
+"y": 18.654
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (4)",
+"x": 34.28,
+"y": -7.003
+},
+{
+"prefab": "Platform_Mover.prefab",
+"name": "Platform_Mover (1)",
+"x": 0.0,
+"y": 51.8
+},
+{
+"prefab": "Platform_Holder.prefab",
+"name": "Platform_Holder (2)",
+"x": -29.95,
+"y": -7.55
+},
+{
+"prefab": "TrooperSpawner.prefab",
+"name": "TrooperSpawner (1)",
+"x": -15.642,
+"y": -21.853
+},
+{
+"prefab": "Paritcles_GhostTrailRopeForce.prefab",
+"name": "Paritcles_GhostTrail",
+"x": -0.68,
+"y": 0.0
+},
+{
+"prefab": "PlayerEventTrigger.prefab",
+"name": "PlayerEventTrigger (2)",
+"x": 148.438,
+"y": 46.334
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (9)",
+"x": -24.38,
+"y": -16.281
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (16)",
+"x": 144.3,
+"y": 24.8
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (3)",
+"x": 82.285,
+"y": 18.761
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (13)",
+"x": 133.869,
+"y": 18.562
+},
+{
+"prefab": "DamagedCollider.prefab",
+"name": "DamagedCollider (1)",
+"x": 34.6,
+"y": 6.232
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider",
+"x": 34.381,
+"y": 19.481
+},
+{
+"prefab": "Platform_SwingHook.prefab",
+"name": "Platform_SwingHook",
+"x": 47.77,
+"y": 34.47
+},
+{
+"prefab": "TrooperSpawner.prefab",
+"name": "TrooperSpawner (3)",
+"x": -4.382,
+"y": 13.177
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (2)",
+"x": 70.06,
+"y": 14.395
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (13)",
+"x": 101.29,
+"y": 37.209
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (19)",
+"x": -49.62,
+"y": -23.106
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (15)",
+"x": 117.952,
+"y": 51.01
+},
+{
+"prefab": "DamagedCollider.prefab",
+"name": "DamagedCollider (6)",
+"x": 22.148,
+"y": -28.49
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (11)",
+"x": 130.975,
+"y": 16.125
+},
+{
+"prefab": "TurretSpawner.prefab",
+"name": "TurretSpawner",
+"x": -24.762,
+"y": -6.343
+},
+{
+"prefab": "TrooperSpawner.prefab",
+"name": "TrooperSpawner (2)",
+"x": 21.878,
+"y": -21.763
+},
+{
+"prefab": "PlayerEventTrigger.prefab",
+"name": "PlayerEventTrigger",
+"x": 114.338,
+"y": 26.334
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (7)",
+"x": 115.764,
+"y": 36.749
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (1)",
+"x": 34.39,
+"y": 19.179
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (8)",
+"x": 74.8,
+"y": 32.871
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (17)",
+"x": -49.69,
+"y": -23.102
+},
+{
+"prefab": "PlayerEventTrigger.prefab",
+"name": "ConfinerChanger_Chapter1ToChapter2",
+"x": 28.817,
+"y": 8.995
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (16)",
+"x": 144.31,
+"y": 24.515
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (3)",
+"x": -3.77,
+"y": -8.98
+},
+{
+"prefab": "DamagedCollider.prefab",
+"name": "DamagedCollider",
+"x": 13.655,
+"y": 2.48
+},
+{
+"prefab": "DamagedCollider.prefab",
+"name": "DamagedCollider (8)",
+"x": 114.146,
+"y": 6.4
+},
+{
+"prefab": "DamagedCollider.prefab",
+"name": "DamagedCollider (7)",
+"x": 9.6,
+"y": -26.36
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (18)",
+"x": -24.57,
+"y": -16.177
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (10)",
+"x": -10.38,
+"y": -16.016
+},
+{
+"prefab": "Platform_Holder.prefab",
+"name": "Platform_Holder",
+"x": 92.6,
+"y": 36.3
+},
+{
+"prefab": "PlayerEventTrigger.prefab",
+"name": "PlayerEventTrigger",
+"x": -101.5,
+"y": -19.94
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (4)",
+"x": 74.83,
+"y": 32.12
+},
+{
+"prefab": "DamagedCollider.prefab",
+"name": "DamagedCollider (5)",
+"x": 34.6,
+"y": -21.007
+},
+{
+"prefab": "HookingGroundCollider.prefab",
+"name": "HookingGroundCollider (5)",
+"x": 108.476,
+"y": 31.26
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (18)",
+"x": 133.84,
+"y": 18.731
+},
+{
+"prefab": "WallCollider.prefab",
+"name": "WallCollider (17)",
+"x": 128.121,
+"y": 18.766
+},
+{
+"prefab": "Platform_SwingHook.prefab",
+"name": "Platform_SwingHook (1)",
+"x": 131.3,
+"y": 33.4
+},
+{
+"prefab": "TrooperSpawner.prefab",
+"name": "TrooperSpawner (3)",
+"x": -4.382,
+"y": 13.177
+},
+{
+"prefab": "DamagedCollider.prefab",
+"name": "DamagedCollider (9)",
+"x": 83.062,
+"y": 43.959
+},
+{
+"prefab": "Platform_Mover.prefab",
+"name": "Platform_Mover",
+"x": 18.83,
+"y": -10.53
+},
+{
+"prefab": "SavePoint.prefab",
+"name": "SavePoint",
+"x": -83.03,
+"y": -25.62
+},
+{
+"prefab": "BasicSetting.prefab",
+"name": "BasicSetting_Scene1",
+"x": 0.0,
+"y": 0.0
+},
+{
+"prefab": "PlayerEventTrigger.prefab",
+"name": "PlayerEventTrigger",
+"x": 23.409,
+"y": -12.786
+},
+{
+"prefab": "ButtonPress.prefab",
+"name": "ButtonPress",
+"x": -14.44,
+"y": 21.09
+},
+{
+"prefab": "Platform_Patroller.prefab",
+"name": "Platform_Patroller",
+"x": 99.0,
+"y": 17.5
+},
+{
+"prefab": "HookInteractableColliderSet.prefab",
+"name": "HookInteractableColliderSet",
+"x": 0.0,
+"y": 0.0
+}
+]
+}

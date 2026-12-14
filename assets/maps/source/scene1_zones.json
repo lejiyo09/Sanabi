@@ -1,0 +1,354 @@
+[
+{
+"kind": "WallCollider",
+"x": 115.658,
+"y": 37.159,
+"w": 1.09,
+"h": 11.575,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": 59.76,
+"y": 17.538,
+"w": 1.01,
+"h": 15.649,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 82.283,
+"y": 18.919,
+"w": 0.926,
+"h": 17.433,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": -3.836,
+"y": -8.985,
+"w": 0.867,
+"h": 14.074,
+"rot": 0.0
+},
+{
+"kind": "DamagedCollider",
+"x": 48.11,
+"y": 24.489,
+"w": 15.553,
+"h": 1.445,
+"rot": 90.0
+},
+{
+"kind": "DamagedCollider",
+"x": 23.7,
+"y": 13.285,
+"w": 1.445,
+"h": 19.936,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": 65.23,
+"y": 21.455,
+"w": 1.01,
+"h": 15.092,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": 34.078,
+"y": -6.938,
+"w": 1.09,
+"h": 13.897,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": -15.97,
+"y": 2.414,
+"w": 12.635,
+"h": 0.929,
+"rot": 90.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 84.989,
+"y": 27.717,
+"w": 6.516,
+"h": 1.11,
+"rot": 90.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 101.282,
+"y": 36.755,
+"w": 0.929,
+"h": 11.937,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 128.118,
+"y": 18.565,
+"w": 0.369,
+"h": 5.3,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": 87.79,
+"y": 18.616,
+"w": 1.01,
+"h": 18.47,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 87.873,
+"y": 18.699,
+"w": 0.926,
+"h": 17.959,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 34.252,
+"y": -6.968,
+"w": 0.929,
+"h": 13.937,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": -24.412,
+"y": -16.239,
+"w": 1.09,
+"h": 16.578,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 144.272,
+"y": 24.886,
+"w": 0.929,
+"h": 34.492,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": 82.259,
+"y": 18.806,
+"w": 0.881,
+"h": 17.943,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 133.855,
+"y": 18.575,
+"w": 0.469,
+"h": 5.226,
+"rot": 0.0
+},
+{
+"kind": "DamagedCollider",
+"x": 34.6,
+"y": 6.336,
+"w": 1.445,
+"h": 12.508,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": 34.351,
+"y": 19.513,
+"w": 1.01,
+"h": 12.728,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 70.033,
+"y": 14.419,
+"w": 9.95,
+"h": 0.926,
+"rot": 90.0
+},
+{
+"kind": "WallCollider",
+"x": 101.258,
+"y": 37.238,
+"w": 1.09,
+"h": 11.575,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": -49.645,
+"y": -23.086,
+"w": 0.831,
+"h": 7.863,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 117.924,
+"y": 51.229,
+"w": 87.477,
+"h": 0.929,
+"rot": 90.0
+},
+{
+"kind": "DamagedCollider",
+"x": 22.148,
+"y": -28.285,
+"w": 24.629,
+"h": 1.445,
+"rot": 90.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 130.962,
+"y": 16.14,
+"w": 5.965,
+"h": 0.412,
+"rot": 90.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 115.729,
+"y": 36.779,
+"w": 1.18,
+"h": 11.771,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 34.36,
+"y": 19.21,
+"w": 1.009,
+"h": 12.123,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 74.772,
+"y": 32.958,
+"w": 0.929,
+"h": 34.81,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": -49.718,
+"y": -23.083,
+"w": 0.929,
+"h": 7.811,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": 144.28,
+"y": 24.6,
+"w": 1.01,
+"h": 33.857,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": -3.798,
+"y": -8.945,
+"w": 0.929,
+"h": 14.28,
+"rot": 0.0
+},
+{
+"kind": "DamagedCollider",
+"x": 13.655,
+"y": 2.655,
+"w": 21.058,
+"h": 1.445,
+"rot": 90.0
+},
+{
+"kind": "DamagedCollider",
+"x": 114.146,
+"y": 6.567,
+"w": 20.079,
+"h": 1.445,
+"rot": 90.0
+},
+{
+"kind": "DamagedCollider",
+"x": 9.6,
+"y": -26.333,
+"w": 1.445,
+"h": 3.172,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": -24.6,
+"y": -16.138,
+"w": 1.009,
+"h": 15.818,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": -10.412,
+"y": -15.976,
+"w": 1.09,
+"h": 15.923,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": 74.8,
+"y": 32.21,
+"w": 1.01,
+"h": 36.262,
+"rot": 0.0
+},
+{
+"kind": "DamagedCollider",
+"x": 34.6,
+"y": -20.891,
+"w": 1.445,
+"h": 14.051,
+"rot": 0.0
+},
+{
+"kind": "HookingGroundCollider",
+"x": 108.448,
+"y": 31.298,
+"w": 15.017,
+"h": 0.929,
+"rot": 90.0
+},
+{
+"kind": "WallCollider",
+"x": 133.827,
+"y": 18.744,
+"w": 0.433,
+"h": 5.139,
+"rot": 0.0
+},
+{
+"kind": "WallCollider",
+"x": 128.108,
+"y": 18.779,
+"w": 0.433,
+"h": 5.139,
+"rot": 0.0
+},
+{
+"kind": "DamagedCollider",
+"x": 83.062,
+"y": 43.995,
+"w": 4.378,
+"h": 5.97,
+"rot": 90.0
+}
+]
