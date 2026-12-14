@@ -1,0 +1,22 @@
+{
+ "00b2d199b96b516448144ab30fb26aed": "com.unity.cinemachine@2.8.9:Runtime/Impulse/CinemachineImpulseListener.cs",
+ "01614664b831546d2ae94a42149d80ac": "com.unity.inputsystem@1.4.4:InputSystem/Plugins/UI/InputSystemUIInputModule.cs",
+ "180ecf9b41d478f468eb3e9083753217": "com.unity.cinemachine@2.8.9:Runtime/Impulse/CinemachineImpulseSource.cs",
+ "2705215ac5b84b70bacc50632be6e391": "com.unity.textmeshpro@3.0.6:Scripts/Runtime/TMP_Settings.cs",
+ "45e653bab7fb20e499bda25e1b646fea": "com.unity.cinemachine@2.8.9:Runtime/Behaviours/CinemachineVirtualCamera.cs",
+ "62899f850307741f2a39c98a8b639597": "com.unity.inputsystem@1.4.4:InputSystem/Plugins/PlayerInput/PlayerInput.cs",
+ "6ad980451443d70438faac0bc6c235a0": "com.unity.cinemachine@2.8.9:Runtime/Components/CinemachineFramingTransposer.cs",
+ "71c1514a6bd24e1e882cebbe1904ce04": "com.unity.textmeshpro@3.0.6:Scripts/Runtime/TMP_FontAsset.cs",
+ "72ece51f2901e7445ab60da3685d6b5f": "com.unity.cinemachine@2.8.9:Runtime/Behaviours/CinemachineBrain.cs",
+ "84a92b25f83d49b9bc132d206b370281": "com.unity.textmeshpro@3.0.6:Scripts/Runtime/TMP_SpriteAsset.cs",
+ "9d1514134bc4fbd41bb739b1b9a49231": "com.unity.2d.tilemap.extras@2.2.4:Runtime/Tiles/RuleTile/RuleTile.cs",
+ "a287be6c49135cd4f9b2b8666c39d999": "com.unity.timeline@1.6.4:Editor/inspectors/TimelineProjectSettings.cs",
+ "ab2114bdc8544297b417dfefe9f1e410": "com.unity.textmeshpro@3.0.6:Scripts/Runtime/TMP_StyleSheet.cs",
+ "ac0b09e7857660247b1477e93731de29": "com.unity.cinemachine@2.8.9:Runtime/Behaviours/CinemachinePipeline.cs",
+ "bfda56da833e2384a9677cd3c976a436": "com.unity.timeline@1.6.4:Runtime/TimelineAsset.cs",
+ "ca9f5fa95ffab41fb9a615ab714db018": "com.unity.inputsystem@1.4.4:InputSystem/Plugins/PlayerInput/DefaultInputActions.inputactions",
+ "f4044717213e31446939f7bd49c896ea": "com.unity.cinemachine@2.8.9:Runtime/Components/CinemachineComposer.cs",
+ "f453f694addf4275988fac205bc91968": "com.unity.cinemachine@2.8.9:Runtime/Behaviours/CinemachineConfiner2D.cs",
+ "f4688fdb7df04437aeb418b961361dc5": "com.unity.textmeshpro@3.0.6:Scripts/Runtime/TextMeshProUGUI.cs",
+ "fa7155796051b734daa718462081dc5f": "com.unity.cinemachine@2.8.9:Runtime/Components/CinemachineTransposer.cs"
+}
